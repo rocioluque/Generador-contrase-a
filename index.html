@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contraseñas Seguras</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Generador de Contraseñas Seguras</h1>
+            <p>Crea contraseñas robustas y seguras con opciones personalizables</p>
+        </header>
+
+        <div class="config-section">
+            <h3><i class="fas fa-cog"></i> Configuración</h3>
+            <div class="config-grid">
+                <div class="config-item">
+                    <label for="length">Longitud:</label>
+                    <div class="input-group">
+                        <input type="range" id="length" min="8" max="50" value="16">
+                        <span id="lengthValue">16</span>
+                    </div>
+                </div>
+                <div class="config-item">
+                    <label for="quantity">Cantidad:</label>
+                    <select id="quantity">
+                        <option value="1">1 contraseña</option>
+                        <option value="3">3 contraseñas</option>
+                        <option value="5" selected>5 contraseñas</option>
+                        <option value="10">10 contraseñas</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="checkbox-grid">
+                <label class="checkbox-item">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="checkmark"></span>
+                    Mayúsculas (A-Z)
+                </label>
+                <label class="checkbox-item">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="checkmark"></span>
+                    Minúsculas (a-z)
+                </label>
+                <label class="checkbox-item">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="checkmark"></span>
+                    Números (0-9)
+                </label>
+                <label class="checkbox-item">
+                    <input type="checkbox" id="symbols" checked>
+                    <span class="checkmark"></span>
+                    Símbolos (!@#$...)
+                </label>
+            </div>
+
+            <div class="advanced-options">
+                <h4><i class="fas fa-sliders-h"></i> Opciones Avanzadas</h4>
+                <div class="checkbox-grid">
+                    <label class="checkbox-item">
+                        <input type="checkbox" id="startWithLetter">
+                        <span class="checkmark"></span>
+                        Comenzar con Letra
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" id="noConsecutive" checked>
+                        <span class="checkmark"></span>
+                        Sin Repetición Consecutiva
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="generate-section">
+            <button id="generateBtn" class="generate-btn">
+                <i class="fas fa-key"></i>
+                Generar Contraseñas
+            </button>
+        </div>
+
+        <div id="output" class="output-section"></div>
+
+        <div class="info-section">
+            <div class="info-card">
+                <i class="fas fa-info-circle"></i>
+                <div>
+                    <h4>Consejos de Seguridad</h4>
+                    <ul>
+                        <li>Usa contraseñas únicas para cada cuenta</li>
+                        <li>Nunca compartas tus contraseñas</li>
+                        <li>Considera usar un gestor de contraseñas</li>
+                        <li>Cambia contraseñas comprometidas inmediatamente</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Rocío Luque Valiente. Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

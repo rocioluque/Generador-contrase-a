@@ -65,11 +65,8 @@ Un generador de contraseñas moderno y seguro desarrollado con HTML, CSS y JavaS
 \`\`\`
 generador-contraseñas/
 ├── index.html          # Estructura HTML principal
-<br>
 ├── style.css           # Estilos y diseño responsive
-<br>
 ├── script.js           # Lógica de generación y UI
-<br>
 ├── README.md           # Documentación del proyecto
 \`\`\`
 
